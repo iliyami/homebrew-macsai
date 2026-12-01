@@ -1,8 +1,8 @@
 cask "mac-sai" do
-  version "1.32.0"
+  version "1.33.1"
   # Set to the published DMG's hash at release time. build-dmg.sh prints
   # "SHA256:" at the end; the release workflow fills this in automatically.
-  sha256 "b5829d8af185aafdc14457e9f3a2c5e40082bcb7d61979413fb37511bebc4868"
+  sha256 "77f2d7ab13253d1ddba13d97dc91448cdc3df84cc65895ee2761a65887e33883"
 
   # Homebrew dropped the optional URL hostname check (Homebrew/brew#23280);
   # keeping it only produced a brew-update warning (issue #147). url and
